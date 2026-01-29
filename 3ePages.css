@@ -1,0 +1,50 @@
+.btn-transparent {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    width: 80px;     /* Taille de l’image */
+    height: 80px;
+}
+.dropdown-menu {
+      display: none; /* caché par défaut */
+      position: absolute;
+      background-color: white;
+      min-width: 160px;
+      box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+      border: 1px solid #ccc;
+      z-index: 1;
+}
+
+    /* Éléments du menu */
+.dropdown-menu a {
+      padding: 12px 16px;
+      display: block;
+      text-decoration: none;
+      color: black;
+}
+
+.dropdown-menu a:hover {
+      background-color: #f1f1f1;
+}
+.btn-ressource {
+  background: transparent;
+  border: none;
+  color: #007BFF;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 10px 20px;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  background-color: white;
+  min-width: 200px;
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+  border: 1px solid #ccc;
+  z-index: 1;
+  padding: 10px;
+}
+#Ressource {
+  display: none;
+}

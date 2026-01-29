@@ -1,0 +1,172 @@
+@font-face {
+    font-family: Borisna;
+    src: url(borisna/Borisna.ttf);
+    font-family: Jacquard;
+    src: url(Jacquard_24/Jacquard24-Regular.ttf)
+}
+
+@media screen and (max-width: 800px) {
+  .left, .main, .right {
+    width: 100%; /* The width is 100%, when the viewport is 800px or smaller */
+  }
+}
+
+body{
+    margin: 0;
+    display: flex;
+    font-family: Borisna;
+    font-size: 35px;
+    /* position: absolute; */
+    width: 100%;
+    height: 100dvh;
+   /* background-color: rgb(59, 78, 140); */
+    background-image: url(IMG_0983\ copie.jpg);
+    background-repeat: no-repeat;
+    /* background-size: cover; */
+    background-size: 100%;
+    background-position: 50%;
+}
+
+
+/* .principal{
+    margin: auto;
+    position: absolute;
+    width: 25%;
+    height: 5%;
+} */
+
+
+#header{
+    height: 40vh;
+    font-size: medium;
+    text-align: center;
+    width: 5%;
+    display: flex;
+    position: absolute;
+    background-color: rgb(227, 162, 247);
+    margin-left: 94%;
+    margin-top: 2vh;
+}
+
+.dieu{
+    position: absolute;
+    /* background-color: aqua; */
+    /* margin-left: 3vh; */
+    margin-left: 2vh;
+    margin-top: 25vh;
+    width: 20%;
+    height: auto;
+}
+
+#imgDieu{
+    height: 100%;
+    width: 100%;
+}
+
+#bannière-dieu{
+    position: relative;
+    /* display: auto; */
+    text-align: center;
+    vertical-align: middle;
+    width: 55%;
+    height: auto;
+    margin: 8%;
+    margin-left: 13vh;
+    margin-top: 61vh;
+     /* background-color: brown; */
+}
+
+.banniere{
+    position: relative;
+    height: 100%;
+    width: 100%;
+}
+
+.NomDieu {
+  position: absolute;
+  font-family: Jacquard;
+  top: 2%;
+  left: 13%;
+  color: rgb(143, 25, 25);
+}
+
+.description{
+    font-family: Jacquard;
+    font-style: bold;
+    font-size: 2.7vh;
+    line-height: 2vh;
+    position: absolute;
+    top: 30%;
+    left: 23%;
+    transform: translate(-15%, 25%);
+    padding: 0%;
+}
+
+b{
+    color: rgb(115, 9, 9);
+}
+
+/* .button-offrande{
+    position: relative;
+    margin-bottom: 200px;
+    position: absolute;
+    margin-top: 50vh;
+    margin-left: 73vh;
+} */
+
+.bouton{
+    margin-top: 50vh;
+    width: 5%;
+    height: auto;
+}
+
+#bouton-offrande-court{
+    /* margin: 5vh; */
+    margin-left: 40%;
+} 
+
+#bouton-offrande-long{
+    margin-left: 55%;
+} 
+
+input{
+    width: 86px;
+    height: auto;
+    position: absolute;
+}
+
+img{
+    width: 100%;
+    height: auto;
+}
+
+#bouton-offrande-court:hover, #bouton-offrande-long:hover{
+    transform: scale(70%) 
+}
+
+button{
+    background-color: rgb(196, 86, 86);
+    height: 7vh;
+    width: 14vh;
+    border-radius: 50px;
+    font-family: Borisna;
+}
+
+#retour{
+    position: absolute;
+    display: flex;
+    margin-top: 2vh;
+    margin-left: 3%;
+    text-align: center;
+    line-height: 8vh;
+    padding-left: 6vh;
+}
+
+/*
+#offrande-court{
+    position: absolute;
+}
+
+#offrande-long{
+    position: absolute;
+}*/

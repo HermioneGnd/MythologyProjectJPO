@@ -1,0 +1,433 @@
+@font-face {
+    font-family: Borisna;
+    src: url(borisna/Borisna.ttf);
+    font-family: Jacquard;
+    src: url(Jacquard_24/Jacquard24-Regular.ttf);
+    font-family: Grenze;
+    src: url(Grenze_Gotisch/GrenzeGotisch-VariableFont_wght.ttf);
+}
+
+body {
+  margin: 0;
+  font-family: Grenze;
+  font-size: 20px;
+  background-image: url("photo\ copie.png");
+  /* background-position-y: -2dvh; */
+  background-repeat: no-repeat;
+  background-size: cover;
+  /* background-position: 40dvh; */
+  background-attachment: fixed;
+}
+
+
+
+    .top-bar {
+      margin-left: 30dvh;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px;
+      color :rgb(49, 47, 47) ;
+      /* font-weight :bold ;  */
+      position :relative;
+      z-index: 1;
+    }
+
+    /* .logo {
+      margin-right: 5dvh;
+      background-color: #a1efd2;
+      height: 60px;
+      width: 110px;
+      border-radius: 10px;
+    } */
+
+    
+    #Ressource {
+      display: none;
+      position: fixed; /* s'affiche par-dessus sans pousser les éléments */
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%); /* centre parfaitement */
+      background-color: rgb(49, 47, 47);
+      padding: 20px;
+      border: 2px solid rgb(49, 47, 47)c;
+      border-radius: 20px;
+      max-width: 600px;
+      width: 90%;
+      max-height: 400px;
+      overflow-y: auto;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      z-index: 9999;
+      overflow: auto;
+    }
+
+
+    .ressource-container {
+      display: flex;  /* correction ici */
+      flex-direction: column;
+      gap: 12px;
+    }
+
+
+
+  
+    .text-block-inventaire{
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 6px 12px;
+      border-radius: 15px;
+      border: 2px solid rgb(49, 47, 47);
+      background-color: #BDDFA6;
+    }
+
+    
+    .text-block-inventaire .round-icon {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      
+      /* flex-shrink: 0; */
+    } 
+
+    .text-block-inventaire .round-icon img {
+      width: 24px;
+      height: 24px;
+
+    } 
+
+    
+
+
+    .text-blocks {
+      
+      display: flex;
+      gap: 10px;
+      margin-left: 10px;
+      flex-direction: row;
+    }
+
+    .text-block {
+      background-image: url(pngtree-background-color-parchment-paper-photo-image_5983014.jpg);
+      background-position: 10dvh;
+      border-radius: 15px;
+      /* border : solid 2px rgb(49, 47, 47); */
+      padding: 4px 8px;
+      display: flex;
+      align-items: center;
+      
+      gap: 6px;
+      white-space :nowrap;
+    }
+
+    .text-block .round-icon {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+    }
+
+    .text-block .round-icon img{
+        width: 20px;
+        height :20px;
+
+    }
+
+    .inventory-button {
+      background-color: brown;
+      color: white;
+      border: none;
+      padding: 8px;
+      border-radius: 15px;
+      font-weight: bold;
+      margin-right: 20px;
+      font-size :20px ;
+      width : auto;
+      position :relative ;
+      z-index :2;
+
+    }
+
+    /* .dropdown-menu {
+      display: none;
+      position: relative ;
+
+      background-color: white;
+      min-width: 200px;
+      box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+      border: 1px solid #ccc;
+      z-index: 1;
+      padding: 10px;
+      z-index :1;
+    } */
+
+      .dropdown-menu {
+        display: none;
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%); /* centrage parfait */
+        background-color: white;
+        padding: 20px;
+        border: 1px solid rgb(49, 47, 47);
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+        z-index: 9999;
+        min-width: 200px;
+      }
+
+
+    .dropdown-menu a {
+      padding: 12px 16px;
+      display: block;
+      text-decoration: none;
+      color: black;
+    } 
+
+    .dropdown-menu a:hover {
+        background-color: #f1f1f1;
+    }
+
+    #Ressource {
+      display: none;
+    }
+
+
+    .main {
+      height: 80vh;
+      display: flex;
+      justify-content: space-between;
+      padding: 20px;
+    }
+
+    .main .center {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+    }
+
+    
+
+
+/* Création d'une zone de survol plus étendue  & invisible */
+    .hitbox { 
+        position: absolute;
+        width: 18dvh;  
+        height: auto;
+        
+    }
+
+    .hitbox:hover {
+      transform: scale(1.2);
+    }
+
+    #verspluton {
+          width: 18dvh;
+          bottom: 52dvh;
+          /* top: 36dvh; */
+          left: 50dvh;
+        }
+
+     #versmars {
+      width: 22dvh;
+      bottom: 66dvh;
+      left: 52dvh;
+    }
+
+    #versjunon {
+      width: 17dvh;
+      bottom: 57.5dvh;
+      left: 96.5dvh;
+    }
+
+
+      #versbacchus {
+      width: 18dvh;
+      bottom: 79.5dvh;
+      left: 41.1dvh;
+    }
+
+ 
+
+      #versneptune {
+      width: 18dvh;
+      bottom: 37dvh;
+      left: 110dvh;
+    }
+
+  
+
+      #versceres {
+      width: 27dvh;
+      bottom: 72.5dvh;
+      left: 76.75dvh;
+    }
+
+   
+
+      #versvulcain {
+      width: 10.5dvh;
+      bottom: 79dvh;
+      left: 60.5dvh;
+    }
+
+  
+      #verstyche {
+      width: 9dvh;
+      bottom: 64dvh;
+      left: 15dvh;
+    }
+
+  
+
+   
+
+    .round-button {
+        width: 20px;
+        height: 20px;
+        background-color : white ;
+        border: 1px solid white;
+        border-radius: 50%;
+        display: inline-block;
+        position: relative;
+        text-decoration: none;
+        transition: transform 0.2s ease, background-color 0.3s, border-color 0.3s;
+    }
+
+
+    
+    .hitbox:hover .round-button {
+      border-color: #888;
+      background-color: #f0f0f0;
+      transform: scale(2); 
+      
+
+    }
+
+    /* Tooltip */
+    .hitbox::after {
+      content: attr(data-tooltip);
+      position: absolute;
+      top: -35px;
+      left: 50%;
+      transform: translateX(-50%);
+      background-color: #333;
+      color: white;
+      padding: 6px 10px;
+      border-radius: 5px;
+      font-size: 13px;
+      white-space: nowrap;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s;
+      z-index: 10;
+    }
+
+    .hitbox:hover::after {
+      opacity: 1;
+    }
+
+     html, body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    height: 100vh;
+    width: 100vw;
+   }
+
+    .sidebar {
+      position: fixed;
+      background-image: url(pngtree-background-color-parchment-paper-photo-image_5983014.jpg);
+      background-position: 50dvh;
+      opacity: 0.8;
+      top: 20%;
+      right: 0;
+      margin-right: 4dvh;
+      width: 180px;
+      /* border : solid black 2px ; */
+      border-radius: 30px;
+      padding: 20px 15px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .sidebar h2 {
+      font-family: 'Grenze', cursive;
+      font-size: 23px;
+      font-weight : bold ;
+      margin-bottom: 10px;
+      flex-wrap:nowrap ;
+      color : black;
+    }
+
+    .sidebar p {
+        font-family :'Grenze', cursive;
+        font-size : 18px ;
+        color : black ;
+    }
+
+    .sidebar .entry {
+      background-image: url(pngtree-background-color-parchment-paper-photo-image_5983014.jpg);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      padding: 4px;
+      border-radius: 15px;
+      /* border :solid black 2px ; */
+    }
+
+    .sidebar .entry .round-icon {
+      width: 25px;
+      height: 25px;
+      border-radius: 50%;
+    }
+
+    .sidebar .entry .round-icon img {
+
+      width: 25px;
+      height: 25px;
+  
+    }
+
+    .sidebar .entry .niveaux {
+      border: none;
+      border-radius: 50%;
+      width: 20px;
+      height: 20px;
+      font-weight: bold;
+      padding-left :5px;
+      align-items :center; 
+    }
+
+
+    .location {
+      position: absolute;
+      bottom: 15px;
+      left: 15px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .location .portrait {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      background-color: brown;
+    }
+
+    .location .portrait img{
+      width: 100px;
+      height: 100px;
+      border: 50%;
+      
+    }
+
+    .location .text {
+      font-size: 35px;
+      font-weight :bold;
+    }
+
+

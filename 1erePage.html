@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mystic-Mic/main</title>
+  <link rel="stylesheet" href="1erePages.css"/>
+
+  
+
+</head>
+<body>
+  <div class="top-bar">
+    <div style="display: flex; align-items: center; gap: 20px">
+      <div class="logo">
+        <!--Implanter l'image du logo ici-->
+      </div>
+      <div class="text-blocks">
+
+        <div class="text-block">
+          <div class="round-icon">
+                <!--Ici implanter une image d'icone d'or-->
+                <img src="pieces.png" alt="icone de pieces">
+          </div>
+          <span >Pièces : <span id="pieces">1000</span></span>
+        </div>
+
+        <div class="text-block">
+          <div class="round-icon">
+                <!--Ici implanter une image d'icone de bois-->
+                <img src="bois.png" alt="icone de bois"/>
+          </div>
+          <span >Bois : <span id="bois">100</span></span>
+        </div>
+        <div class="text-block">
+          <div class="round-icon">
+                <img src ="fer.PNG" alt="Image de fer"/>
+          </div>
+          <span> Fer : <span id="fer">46</span></span>
+        </div>
+        <div class="text-block">
+          <div class="round-icon">
+              <img src ="charbon.png" alt="Image de charbon"/>  
+          </div>
+          <span> Charbon  : <span id="charbon">50</span></span>
+        </div>
+
+        <div class="text-block">
+          <div class="round-icon">
+              <img src ="blé.png" alt="Image de ble"/>
+          </div>
+          <span >Céréales : <span id="cereales">40</span></span>
+        </div>
+
+        <div class="text-block">
+          <div class="round-icon">
+             <img src ="oeuf.png" alt="Image d'oeuf'"/>
+  
+          </div>
+          <span> Oeufs : <span id="oeufs">200</span></span>
+          
+        </div>
+
+        <div class="text-block">
+          <div class="round-icon">
+               <img src="boeuf.png" alt="Image de boeuf"/>
+          </div>
+          <span >Boeufs : <span id="boeufs">16</span></span>
+        </div>
+        <!-- <div class="text-block">
+          <div class="round-icon">
+                
+          </div>
+          <span >Poissons : <span id="poissons">80</span></span>
+        </div>
+        <div class="text-block">
+          <div class="round-icon">
+                
+          </div>
+          <span >Perles : <span id="perles">4</span></span>
+        </div> -->
+
+        <!-- <div class="text-block">
+          <div class="round-icon">
+                
+          </div>
+          <span> Gemmes : <span id="gemmes">2</span></span>
+        </div>
+
+        <div class="text-block">
+          <div class="round-icon">
+                
+          </div>
+          <span> Vin : <span id="vin">27</span></span>
+        </div>
+
+        <div class="text-block">
+          <div class="round-icon">
+                
+          </div>
+          <span> Marbre : <span id="marbre">9</span></span>
+        </div> -->
+
+        <!-- <div class="text-block">
+          <div class="round-icon">
+                
+          </div>
+          <span> Marcassins : <span id="marcassin">1</span></span>
+
+        </div>
+        <div class="text-block">
+          <div class="round-icon">
+                
+          </div>
+          <span> Blason d'armées vaincues : <span id="blason">0</span></span>
+          
+        </div>
+        <div class="text-block">
+          <div class="round-icon">
+                
+          </div>
+          <span> Algues : <span id="algue">2</span></span>
+          
+        </div>
+                <div class="text-block">
+          <div class="round-icon">
+                
+          </div>
+          <span> Encre : <span id="encre">10</span></span>
+          
+        </div>
+        </div>
+        <div class="text-block">
+          <div class="round-icon">
+                
+          </div>
+          <span> Raisins : <span id="raisins">10</span></span>
+          
+        </div>
+        <div class="text-block">
+          <div class="round-icon">
+               <img src="olives.png" alt="Image d'olive"/>  
+          </div>
+          <span> Olives : <span id="olives">10</span></span>
+          
+        </div> -->
+      </div>
+    </div>
+    <button class="inventory-button">Inventaire</button>
+    <div id="Ressource" class="dropdown-ressource">
+      <div class="ressource-container">
+        
+
+        <div class="text-block-inventaire">
+          <div class="round-icon">
+                <!--Ici implanter une image d'icone d'or-->
+              <img src ="pieces.png" alt="Image d'oeuf'"/>
+          </div>
+          <span >Pièces : <span id="pieces">1000</span></span>
+        </div>
+
+        <div class="text-block-inventaire">
+          <div class="round-icon">
+                <!--Ici implanter une image d'icone de bois-->
+                <img src ="bois.png" alt="Image d'oeuf'"/>
+          </div>
+          <span >Bois : <span id="bois">100</span></span>
+        </div>
+        <div class="text-block-inventaire">
+          <div class="round-icon">
+                <img src ="fer.PNG" alt="Image d'oeuf'"/>
+          </div>
+          <span> Fer : <span id="fer">46</span></span>
+        </div>
+        <div class="text-block-inventaire">
+          <div class="round-icon">
+                <img src ="charbon.png" alt="Image d'oeuf'"/>
+          </div>
+          <span> Charbon  : <span id="charbon">50</span></span>
+        </div>
+
+        <div class="text-block-inventaire">
+          <div class="round-icon">
+                <!--Ici implanter une image d'icone de cereales-->
+                <img src ="blé.png" alt="Image d'oeuf'"/>
+          </div>
+          <span >Céréales : <span id="cereales">40</span></span>
+        </div>
+
+        <div class="text-block-inventaire">
+          <div class="round-icon">
+                <img src ="oeuf.png" alt="Image d'oeuf'"/>
+          </div>
+          <span> Oeufs : <span id="oeufs">200</span></span>
+          
+        </div>
+
+        <div class="text-block-inventaire">
+          <div class="round-icon">
+              <img src ="boeuf.png" alt="Image boeuf'"/>  
+          </div>
+          <span >Boeufs : <span id="boeufs">16</span></span>
+        </div>
+        
+        <div class="text-block-inventaire">
+          <div class="round-icon">
+                <img src ="poisson.PNG" alt="Image d'oeuf'"/>
+          </div>
+          <span >Poissons : <span id="poissons">80</span></span>
+        </div>
+        <div class="text-block-inventaire">
+          <div class="round-icon">
+                <img src ="perle.png" alt="Image d'oeuf'"/>
+          </div>
+          <span >Perles : <span id="perles">4</span></span>
+        </div> 
+
+        <div class="text-block-inventaire">
+          <div class="round-icon">
+                <img src ="gemme.png" alt="Image d'oeuf'"/>
+          </div>
+          <span> Gemmes : <span id="gemmes">2</span></span>
+        </div>
+
+        <div class="text-block-inventaire">
+          <div class="round-icon">
+              <img src ="vin.png" alt="Image d'oeuf'"/>
+          </div>
+          <span> Vin : <span id="vin">27</span></span>
+        </div>
+
+        <div class="text-block-inventaire">
+          <div class="round-icon">
+                <img src ="marbre.png" alt="Image d'oeuf'"/>
+          </div>
+          <span> Marbre : <span id="marbre">9</span></span>
+        </div> 
+
+        <div class="text-block-inventaire">
+          <div class="round-icon">
+                <img src ="marcassin.png" alt="Image d'oeuf'"/>
+          </div>
+          <span> Marcassins : <span id="marcassin">1</span></span>
+
+        </div>
+        <div class="text-block-inventaire">
+          <div class="round-icon">
+              <img src ="blason.png" alt="Image d'oeuf'"/>  
+          </div>
+          <span> Blason d'armées vaincues : <span id="blason">0</span></span>
+          
+        </div>
+        <div class="text-block-inventaire">
+          <div class="round-icon">
+                <img src ="algue.png" alt="Image d'oeuf'"/>
+          </div>
+          <span> Algues : <span id="algue">2</span></span>
+          
+        </div>
+                <div class="text-block-inventaire">
+          <div class="round-icon">
+                <img src ="encre.png" alt="Image d'oeuf'"/>
+          </div>
+          <span> Encre : <span id="encre">10</span></span>
+          
+        </div> 
+      </div>
+    </div>
+  </div>
+
+
+
+  <div class="main">
+    <div class="center">
+            
+                <a href="PLUTON.html"><input type="image" src="Tpluton.png" class="hitbox"  id="verspluton" data-tooltip="Entrer dans le temple de Pluton" class="button"></a>
+                <a href="MARS.html"><input type="image" src="Tmars.png" class="hitbox"  id="versmars" data-tooltip="Entrer dans le temple de Mars" class="button"></a>
+                <a href="NEPTUNE.html"><input type="image" src="Tneptune.png" class="hitbox"  id="versneptune" data-tooltip="Entrer dans le temple de Neptune" class="button"></a>
+                <a href="TYCHE.html"><input type="image" src="Ttyche.png" class="hitbox"  id="verstyche" data-tooltip="Entrer dans le temple de Tyché" class="button"></a>
+                <a href="VULCAIN.html"><input type="image" src="Tvulcain.png" class="hitbox"  id="versvulcain" data-tooltip="Entrer dans le temple de Vulcain" class="button"></a>
+                <a href="BACCHUS.html"><input type="image" src="Tbacchus.png" class="hitbox"  id="versbacchus" data-tooltip="Entrer dans le temple de Bacchus" class="button"></a>
+                <a href="JUNON.html"><input type="image" src="Tjunon.png" class="hitbox"  id="versjunon" data-tooltip="Entrer dans le temple de Junon" class="button"></a>
+                <a href="CERES.html"><input type="image" src="Tceres.png" class="hitbox"  id="versceres" data-tooltip="Entrer dans le temple de Cérès" class="button"></a>
+            
+      </div> 
+
+      
+
+      <div class="location">
+        <div class="portrait">
+            <!--Ici intégrer un portrait du joueur-->
+            <img src ="romain.png" alt="Image d'oeuf'"/>
+        </div>
+        <div class="text">
+          <strong>Rome</strong><br/>
+          An: <span id="annee">-353</span> a.v. J.C
+        </div>
+      </div>
+    </div>
+
+    <aside class="sidebar">
+      <h2>Compétences</h2>
+      <div class="entry">
+        <div class="round-icon">
+            <!--Insérer l'image d'une compétence ici-->
+            <img src ="santé.png" alt="Image d'oeuf'"/>
+        </div>
+            <p>Démographie</p>
+            <p class="niveaux"><span id="niv_sante">5</span></p>
+        </div>
+
+        <div class="entry">
+            <div class="round-icon">
+                <!--Insérer l'image d'une compétence ici-->
+                <img src="education.png"/>
+            </div>
+            <p>Education</p>
+            <p class="niveaux"><span id="niv_education">1</span></p>
+        </div>
+
+        <div class="entry">
+            <div class="round-icon">
+                <!--Insérer l'image d'une compétence ici-->
+                <img src ="epee.png" alt="Image d'oeuf'"/>
+            </div>
+            <p>Combativité</p>
+            <p class="niveaux"><span id="niv_combat">1</span></p>
+        </div>
+        <div class="entry">
+            <div class="round-icon">
+                <!--Insérer l'image d'une compétence ici-->
+                <img src="agriculture.png"/>
+            </div>
+            <p>Agriculture</p>
+            <p class="niveaux"><span id="niv_agriculture">1</span></p>
+        </div>
+
+        <div class="entry">
+            <div class="round-icon">
+                <!--Insérer l'image d'une compétence ici-->
+                <img src="pioche.png" />
+            </div>
+            <p>Production minière</p>
+            <p class="niveaux"><span id="niv_mines">1</span></p>
+        </div>
+    </aside>
+  </div>
+  <script src="3ePagess.js"></script>
+</body >
+
+</html>
+
+

@@ -1,0 +1,459 @@
+@font-face {
+    font-family: Borisna;
+    src: url(borisna/Borisna.ttf);
+    font-family: Jacquard;
+    src: url(Jacquard_24/Jacquard24-Regular.ttf);
+    font-family: Grenze;
+    src: url(Grenze_Gotisch/GrenzeGotisch-VariableFont_wght.ttf);
+}
+
+@media screen and (max-width: 800px) {
+  .left, .main, .right {
+    width: 100%; /* The width is 100%, when the viewport is 800px or smaller */
+  }
+}
+
+body{
+    margin: 0;
+    display: flex;
+    font-family: Borisna;
+    font-size: 35px;
+    /* position: absolute; */
+    width: 100%;
+    height: 100dvh;
+   /* background-color: rgb(59, 78, 140); */
+    background-image: url(templeJunon.PNG);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+/* .principal{
+    margin: auto;
+    position: absolute;
+    width: 25%;
+    height: 5%;
+} */
+
+
+#header{
+    height: 40vh;
+    font-size: medium;
+    text-align: center;
+    width: 5%;
+    display: flex;
+    position: absolute;
+    background-color: rgb(227, 162, 247);
+    margin-left: 94%;
+    margin-top: 2vh;
+}
+
+.dieu{
+    position: absolute;
+    /* background-color: aqua; */
+    /* margin-left: 3vh; */
+    margin-left: 2vh;
+    margin-top: 28vh;
+    width: 12%;
+    height: auto;
+}
+
+#imgDieu{
+    height: 100%;
+    width: 100%;
+}
+
+#bannière-dieu{
+    position: relative;
+    /* display: auto; */
+    text-align: center;
+    vertical-align: middle;
+    width: 55%;
+    height: auto;
+    margin: 8%;
+    margin-left: 13vh;
+    margin-top: 61vh;
+     /* background-color: brown; */
+}
+
+.banniere{
+    position: relative;
+    height: 100%;
+    width: 100%;
+}
+
+.NomDieu {
+  position: absolute;
+  font-family: Grenze;
+  top: -4%;
+  left: 15%;
+  color: rgb(143, 25, 25);
+}
+
+.description{
+    font-family: Grenze;
+    font-style: bold;
+    font-size: 2.7vh;
+    line-height: 2vh;
+    position: absolute;
+    top: 30%;
+    left: 23%;
+    transform: translate(-15%, 25%);
+    padding: 0%;
+}
+
+b{
+    color: rgb(115, 9, 9);
+}
+
+/* .button-offrande{
+    position: relative;
+    margin-bottom: 200px;
+    position: absolute;
+    margin-top: 50vh;
+    margin-left: 73vh;
+} */
+
+.bouton{
+    margin-top: 50vh;
+    width: 5%;
+    height: auto;
+}
+
+#bouton-offrande-court-junon{
+    width: 10%;
+    height: auto;
+    /* margin: 5vh; */
+    margin-left: 40%;
+} 
+
+#bouton-offrande-long-junon{
+    width: 10%;
+    height: auto;
+    margin-left: 50%;
+} 
+
+input{
+    width: 86px;
+    height: auto;
+    position: absolute;
+}
+
+img{
+    width: 100%;
+    height: auto;
+}
+
+#bouton-offrande-court-junon:hover, #bouton-offrande-long-junon:hover{
+    transform: scale(70%) 
+}
+
+button{
+    background-color: rgb(196, 86, 86);
+    height: 7vh;
+    width: 14vh;
+    border-radius: 50px;
+    font-family: Borisna;
+}
+
+#retour{
+    font-family: Grenze;
+    font-size: 3dvh;
+    position: absolute;
+    display: flex;
+    margin-top: 2vh;
+    margin-left: 3%;
+    text-align: center;
+    line-height: 6vh;
+    padding-left: 3dvh;
+}
+
+/*
+#offrande-court{
+    position: absolute;
+}
+
+#offrande-long{
+    position: absolute;
+}*/
+
+.dropdown-menu {
+      display: none; /* caché par défaut */
+      position: absolute;
+      background-color: white;
+      min-width: 160px;
+      box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+      border: 1px solid #ccc;
+      z-index: 1;
+}
+
+    /* Éléments du menu */
+.dropdown-menu a {
+      padding: 12px 16px;
+      display: block;
+      text-decoration: none;
+      color: black;
+}
+
+.dropdown-menu a:hover {
+      background-color: #f1f1f1;
+}
+/*
+.btn-ressource {
+  background: transparent;
+  border: none;
+  color: #007BFF;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 10px 20px;
+}*/
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  background-color: white;
+  min-width: 200px;
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+  border: 1px solid #ccc;
+  z-index: 1;
+  padding: 10px;
+}
+#Ressource {
+  display: none;
+  position: absolute;
+  right: 30vw;
+  top: 20vh;
+  background-image: url(pergament-papier-hintergrund-textur-1675507720zZF.jpg);
+  /* background-position: 20dvh; */
+  padding: 15px;
+  /* border: 1px solid #ccc; */
+  border-radius: 8px;
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+  z-index: 2;
+  min-width: 50%;
+}
+#Ressource table {
+  width: 80%;
+  border-collapse: collapse;
+  font-family: Grenze;
+  font-size: 110%;
+  color: rgb(46, 43, 43);
+}
+
+#Ressource th, #Ressource td {
+  font-family: Grenze;
+  font-size: 5dvh;
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid #dcdbbc;
+}
+
+#Ressource th {
+  background-color: #dcdbbc;
+  font-weight: bold;
+}
+
+#Ressource tr:hover {
+  background-color: #dcdbbc
+}
+#bouton-boeuf{
+    color: #78664e;
+}
+#bouton-poisson{
+    color: #78664e;
+}
+#bouton-charbon
+{
+    color: #78664e;
+}
+
+caption {
+  font-weight: 800;
+  font-size: 120% !important;
+  color: black;
+  text-align: left;
+  margin-left: 2dvh;
+  /* padding: 8px; */
+}
+.sidebar {
+    background-image: url(pngtree-background-color-parchment-paper-photo-image_5983014.jpg);
+    background-position: 50dvh;
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: #dcdbbc;
+    /* border: 3px solid #fff; */
+    border-radius: 25px;
+    padding: 20px;
+    width: 260px;
+    height: 60%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 1000;
+}
+
+.sidebar h2 {
+    font-family: Grenze, cursive;
+    font-size: 30px;
+    font-weight: bold;
+    color: black;
+    text-align: center;
+    padding: 0;
+}
+
+.sidebar .entry {
+    background-image: url(pngtree-background-color-parchment-paper-photo-image_5983014.jpg);
+    background-position: 5dvh;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    justify-content: space-between;
+    background-color: #9f8c8c;
+    /* border: 2px solid white; */
+    border-radius: 15px;
+    height: 5%;
+    padding: 6px 10px;
+    color: #333;
+}
+
+.sidebar p {
+    font-family: Grenze;
+    font-size: 7px;
+    color: black;
+    margin: 0;
+}
+
+.sidebar .entry {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      padding: 4px;
+      border-radius: 15px;
+      /* border :solid white 2px ; */
+}
+
+.sidebar .entry .niveaux {
+      /* background-color: #a1efd2; */
+      border: none;
+      border-radius: 50%;
+      width: 20px;
+      height: 20px;
+      font-weight: bold;
+      padding-left :5px;
+      align-items :center; 
+}
+
+.location {
+      position: absolute;
+      bottom: 15px;
+      left: 15px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+}
+
+.location .portrait {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      background-color: #f5d58f;
+}
+
+.location .text {
+      font-size: 22px;
+      font-weight :bold;
+}
+
+.sidebar p {
+    font-family : Grenze;
+    font-size : 20px ;
+    /* color : white ; */
+ }
+
+.sidebar .entry {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 4px;
+    border-radius: 15px;
+    /* border :solid white 2px ; */
+}
+
+/* .sidebar .entry .round-icon {
+    background-color: #a1efd2;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+} */
+
+.sidebar .entry .niveaux {
+    /* background-color: #a1efd2; */
+    border: none;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    font-weight: bold;
+    padding-left :5px;
+    align-items :center; 
+}
+
+.location {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    display: flex;
+    align-items: center;
+     gap: 10px;
+}
+
+.location .portrait {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: #f5d58f;
+}
+
+.location .text {
+    font-size: 22px;
+    font-weight :bold;
+}
+
+.main {
+    margin-right: 300px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    padding: 40px;
+    justify-content: flex-start;
+    align-items: flex-start;
+    height: 40vh;
+    box-sizing: border-box;
+}
+
+.main .center {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    position: relative;
+}
+.entry {
+  background-color: #f5f5f5;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.niveaux {
+  margin-left: 70%;
+}
+/* p{
+    width: 40%;
+} */
